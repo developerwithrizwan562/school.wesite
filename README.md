@@ -1,0 +1,2 @@
+# school.wesite
+just website
